@@ -182,11 +182,11 @@ export default function Portfolio() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
                   <p className="text-sm text-foreground/60 mb-2 font-medium">Languages</p>
-                  <p className="text-foreground/70">Dart, Java, Python, HTML, CSS, JavaScript</p>
+                  <p className="text-foreground/70">Dart, Python, HTML, CSS, JavaScript</p>
                 </div>
                 <div>
                   <p className="text-sm text-foreground/60 mb-2 font-medium">Frameworks & SDKs</p>
-                  <p className="text-foreground/70">Flutter, Flask, .NET</p>
+                  <p className="text-foreground/70">Flutter, React, Flask, .NET</p>
                 </div>
                 <div>
                   <p className="text-sm text-foreground/60 mb-2 font-medium">State Management</p>
