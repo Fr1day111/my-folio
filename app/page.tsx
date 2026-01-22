@@ -172,7 +172,7 @@ export default function Portfolio() {
       {/* About Section */}
       <section id="about" className="py-20 px-4 sm:px-6 lg:px-8 bg-secondary/30 border-y border-border">
         <div className="max-w-6xl mx-auto space-y-12">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-16 items-start">
             <div className="md:col-span-2">
               <h2 className="text-3xl font-bold mb-6">About</h2>
               <p className="text-foreground/70 leading-relaxed mb-6">
@@ -199,7 +199,7 @@ export default function Portfolio() {
               </div>
             </div>
             <div className="flex justify-center">
-              <div className="relative w-70 h-70 ">
+              <div className="relative w-120 h-120 ">
                 <div className="absolute inset-0 bg-gradient-to-br from-accent/40 to-accent/10 rounded-2xl blur-xl opacity-40" />
                 <div className="relative w-full h-full rounded-2xl overflow-hidden border-3 border-accent/40 shadow-xl transform rotate-2 hover:-rotate-2 transition-transform duration-500">
                   <Image
