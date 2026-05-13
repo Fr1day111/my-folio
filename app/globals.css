@@ -121,5 +121,37 @@
   }
   body {
     @apply bg-background text-foreground;
+    background: #0c1010;
+    color: #e7e7e1;
+    scroll-behavior: smooth;
+    text-rendering: geometricPrecision;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  ::selection {
+    background: #a9c2ff;
+    color: #0b2244;
+  }
+}
+
+@layer components {
+  .section-kicker {
+    @apply inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.38em] text-[#a9c2ff];
+  }
+
+  .section-kicker::after {
+    content: "";
+    @apply h-px w-10 bg-[#a9c2ff]/65;
+  }
+
+  .form-label {
+    @apply text-xs font-bold uppercase tracking-[0.24em] text-[#8f96a3];
+  }
+
+  .contact-field {
+    @apply mt-3 w-full border border-white/10 bg-black/10 px-5 py-4 text-[#d7d9d5] outline-none transition placeholder:text-[#626970] focus:border-[#a9c2ff]/70 focus:bg-black/20;
   }
 }
